@@ -1,0 +1,12 @@
+a=int(input())
+b=int(input())
+if(a%3==0):
+    if(b%3==0):
+        print(a+b)
+    else:
+        print(a)
+else:
+    if(b%3==0):
+            print(b)
+    else:
+            print(0)

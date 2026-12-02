@@ -1,0 +1,6 @@
+print ("Ének zendül,")
+print ("Messze zsong a hálaének,")
+print ("Az én kedves kis falumban")
+print ("Karácsonykor")
+print ("Az én kedves kis falumban")
+print ("Magába száll minden lélek.")

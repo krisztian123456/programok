@@ -1,0 +1,26 @@
+a=int(input())
+b=int(input())
+c=int(input())
+
+if(a%5==0):
+    if(b%5==0):
+        if(c%5==0):
+            print(0)
+        else:
+            print(c)
+    else:
+        if(c%5==0):
+            print(b)
+        else:
+            print(b+c)
+else:
+    if(b%5==0):
+        if(c%5==0):
+            print(a)
+        else:
+            print(a+c)
+    else:
+        if(c%5==0):
+            print(a+b)
+        else:
+            print(a+b+c)

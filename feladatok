@@ -1,0 +1,22 @@
+print("Add meg az első racionális számot")
+a = float(input())
+print("Add meg a második racionális számot")
+b = float(input())
+c = a + b
+print("A két racionális szám összege", c)
+
+print("Add meg az első számot")
+a = int(input())
+print("Add meg a második számot")
+b = int(input())
+c = a + b
+print("A két szám összege", c)
+
+print("Hány éves vagy?")
+a = int(input())
+b = a + 2
+print(b , " éves leszel 2 év múlva")
+
+print("Mi a neved?")
+nev=input()
+print("Hello ", nev)
